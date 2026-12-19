@@ -42,3 +42,38 @@ points = points + bonusPoints-redeemedPoints;
 const finalPoints = points;
 
 console.log(finalPoints, isVip);
+
+// Problem 5: Basic Math Summary
+const firstNumber = 12;
+const secondNumber = 4;
+const operationLabel="Pair Check";
+const isSameValue=false;
+const sum = firstNumber + secondNumber;
+const difference = firstNumber - secondNumber;
+console.log(operationLabel, isSameValue, sum, difference);
+
+// Problem 6: Updating Counter & State
+
+let sessionCount = "Session A";
+let retryCount = 0;
+let isConnected = false;
+retryCount = retryCount + 3;
+isConnected = true;
+console.log(sessionCount, retryCount, isConnected);
+
+// Problem 7: Swapping Two Numbers
+
+let a = 10;
+let b = 20;
+const  temp = a;
+a = b;
+b = temp;
+console.log(a, b);
+
+
+// problem 8:Type Check & Final Summary
+
+const buildName = "Build 12";
+const durationSec = 45;
+const isPassed = true;
+console.log(buildName,typeof buildName, durationSec,typeof durationSec, isPassed,typeof isPassed);
